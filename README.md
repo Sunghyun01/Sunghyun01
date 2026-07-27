@@ -74,7 +74,8 @@
 
 | DATE | PROJECT | STACK | ETC |
 |---|---|---|---|
-| <code>2025.01&nbsp;~&nbsp;2026.06</code> | **SINGLEX HR - LG CNS** | JAVA, Devon NCD<br>Mysql, SAP SuccessFactors | SM<br>(LG, LX) |
+| <code>2026.08&nbsp;~&nbsp;ING</code> | **SMART Bill** | SAP - ABAP |  |
+| <code>2025.01&nbsp;~&nbsp;2026.08</code> | **SINGLEX HR - LG CNS** | JAVA, Devon NCD<br>Mysql, SAP SuccessFactors | SM<br>(LG, LX) |
 | <code>2024.07&nbsp;~&nbsp;2025.01</code> | **SINGLEX HR - LG CNS** | JAVA, Devon NCD<br>Mysql, SAP SuccessFactors | SI<br>(LG Electronics & LG Magna e-Powertrain) |
 | <code>2024.03&nbsp;~&nbsp;2024.07</code> | **MND** | Confidential | Confidential |
 | <code>2023.01&nbsp;~&nbsp;2024.01</code> | **KAC** | JAVA, WebSquare<br>Tibero | SM<br>(HR, e-MAS, LMS) |
