@@ -8,7 +8,7 @@
   <br/>
   <p>
     <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=HTML5&logoColor=white"/>
-    <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=CSS3&logoColor=white"/>
+    <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=CSS&logoColor=white"/>
     <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
     <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white"/>
     <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
@@ -51,9 +51,10 @@
   <summary><b>🗄️ Database</b></summary>
   <br/>
   <p>
-    <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=databricks&logoColor=white"/>
     <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Tibero-2F2F2F?style=flat-square&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Tibero-2F2F2F?style=flat-square&logo=databricks&logoColor=white"/>
+    <img src="https://img.shields.io/badge/S/4 HANA-0FAAFF?style=flat-square&logo=sap&logoColor=white"/>
   </p>
 </details>
 
@@ -74,7 +75,7 @@
 
 | DATE | PROJECT | STACK | ETC |
 |---|---|---|---|
-| <code>2026.08&nbsp;~&nbsp;ING</code> | **SMART Bill** | SAP - ABAP |  |
+| <code>2026.08&nbsp;~&nbsp;ING</code> | **SMART Bill** | SAP - ABAP | Company<br>&nbsp; |
 | <code>2025.01&nbsp;~&nbsp;2026.08</code> | **SINGLEX HR - LG CNS** | JAVA, Devon NCD<br>Mysql, SAP SuccessFactors | SM<br>(LG, LX) |
 | <code>2024.07&nbsp;~&nbsp;2025.01</code> | **SINGLEX HR - LG CNS** | JAVA, Devon NCD<br>Mysql, SAP SuccessFactors | SI<br>(LG Electronics & LG Magna e-Powertrain) |
 | <code>2024.03&nbsp;~&nbsp;2024.07</code> | **MND** | Confidential | Confidential |
